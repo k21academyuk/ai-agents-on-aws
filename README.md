@@ -68,7 +68,7 @@ Before running the lab, make sure you have:
 - An **AWS account** with the following permissions:
   - Amazon Bedrock model access (Amazon Nova Lite in `us-east-1`)
   - AWS AgentCore Memory (create, read, write)
-- AWS credentials configured locally or via IAM role (SageMaker Studio, EC2, etc.)
+- AWS credentials configured via IAM role (SageMaker Studio having Administrator access.)
 
 ---
 
