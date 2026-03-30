@@ -1,6 +1,6 @@
 # 🎬 Movie Recommendation Agent with Persistent Memory
 
-A hands-on beginner lab that teaches you how to build an AI agent that **remembers your movie preferences across sessions** using **AWS AgentCore Memory** and **Strands Agents**.
+A hands-on lab that teaches you how to build an AI agent that **remembers your movie preferences across sessions** using **AWS AgentCore Memory** and **Strands Agents**.
 
 ---
 
