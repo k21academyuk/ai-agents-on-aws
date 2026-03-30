@@ -72,44 +72,11 @@ Before running the lab, make sure you have:
 
 ---
 
-## Quick Start
-
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/<your-org>/movie-agent-lab.git
-cd movie-agent-lab
-```
-
-### 2. Install dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-> **SageMaker Studio users:** The notebook handles this automatically using an
-> isolated virtual environment at `/tmp/agentcore_env`. Just run the first cell.
-
-### 3. Open the notebook
-
-```bash
-jupyter notebook movie-agent.ipynb
-```
-
-Or open it directly inside **SageMaker Studio**.
-
-### 4. Run cells in order
-
-Work through the notebook top to bottom, one cell at a time.
-Each step has a markdown explanation followed by the code cell.
-
----
-
 ## Repository Structure
 
 ```
 movie-agent-lab/
-├── movie-agent.ipynb        # Main lab notebook (annotated, beginner-friendly)
+├── movie-agent.ipynb        # Main lab notebook 
 ├── requirements.txt         # Python dependencies
 └── README.md                # This file
 ```
@@ -197,17 +164,3 @@ Agent: Given that you've mentioned disliking movies like Tenet, I'd suggest
 
 ---
 
-## Next Steps
-
-Once you have completed the lab, here are some ways to extend it:
-
-- **Add more tools** — integrate a real movie database (TMDB API) or a streaming availability checker
-- **Add a SEMANTIC strategy** — store summaries of specific movie discussions, not just preferences
-- **Build a chat UI** — use Gradio or Streamlit for a proper interactive interface
-- **Deploy to production** — use `movie_agent_runtime.py` to host the agent on AgentCore Runtime as a live API
-
----
-
-## License
-
-This lab is provided for educational purposes as part of the **K21 Academy AWS AI/ML Program**.
